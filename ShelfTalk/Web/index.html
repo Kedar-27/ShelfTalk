@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>ShelfTalk</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body { margin: 0; padding: 12px; font-family: system-ui, sans-serif; }
+      aiconnect-chat { display: block; --aic-inline-height: calc(100dvh - 24px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+    </style>
+    <script src="/bridge.js" defer></script>
+    <script src="/aiconnect-elements.js" data-site-key="{{SITE_KEY}}" defer></script>
+  </head>
+  <body>
+    <aiconnect-chat variant="inline" heading="Shelf assistant" credit
+      system="You help the user with the reading list stored in this app. Call list_books before you talk about the list or change it. Add or finish a book only when the user asks. Answer in the user's language, in a few sentences."
+      suggestions='["What should I read next?", "Add Piranesi by Susanna Clarke"]'
+      tool-labels='{"list_books": "Reading your shelf", "add_book": "Adding a book", "finish_book": "Marking a book as finished"}'></aiconnect-chat>
+  </body>
+</html>
